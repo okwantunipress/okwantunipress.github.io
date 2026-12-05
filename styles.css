@@ -189,7 +189,7 @@ h2 { font-size: clamp(30px, 4.2vw, 40px); line-height: 1.1; letter-spacing: -0.0
 .cards { margin-top: 44px; display: grid; gap: 20px; text-align: left; }
 .cards.three { grid-template-columns: repeat(3, 1fr); }
 .cards.two { grid-template-columns: repeat(2, 1fr); max-width: 840px; margin-inline: auto; }
-.cards.four { grid-template-columns: repeat(4, 1fr); gap: 14px; text-align: center; }
+.cards.five { grid-template-columns: repeat(5, 1fr); gap: 14px; text-align: center; }
 
 .card {
   padding: 24px 24px 26px;
@@ -233,7 +233,7 @@ footer .mark img { width: 30px; opacity: 0.8; }
   section { padding: 76px 0; }
   .hero { padding: 20px 0 72px; }
   .cards.three, .cards.two { grid-template-columns: 1fr; }
-  .cards.four { grid-template-columns: repeat(2, 1fr); }
+  .cards.five { grid-template-columns: repeat(2, 1fr); }
   .nav-links a { display: none; }
 }
 
