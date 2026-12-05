@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="tw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Okwantuni Media · Okwantuni Press</title>
+<meta name="description" content="Wiase nyinaa mu anansesɛm, wɔ Twi mu. Okwantuni Media translates and adapts books, film and voices from around the world into Twi/Akan.">
+<meta property="og:title" content="Okwantuni Media">
+<meta property="og:description" content="Stories from around the world, carried home in Twi/Akan.">
+<meta property="og:image" content="https://okwantunipress.github.io/assets/banner.jpg">
+<meta name="theme-color" content="#000000">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!--
+  Every piece of text is written twice: Twi first, English second.
+    <x class="t"><span lang="tw">Twi</span><span lang="en">English</span></x>
+  English is revealed on hover (or tap), or pinned with the nav toggle.
+-->
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <img src="assets/logo-white.png" alt="" width="806" height="591">
+      Okwantuni Media
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="t" href="#follow"><span lang="tw">Di yɛn akyi</span><span lang="en">Follow</span></a>
+      <a class="t" href="#mission"><span lang="tw">Botaeɛ</span><span lang="en">Mission</span></a>
+      <a class="t" href="#projects"><span lang="tw">Nnwuma</span><span lang="en">Projects</span></a>
+      <a class="t" href="#vision"><span lang="tw">Anisoadehunu</span><span lang="en">Vision</span></a>
+      <a class="t" href="#contact"><span lang="tw">Nkitahodie</span><span lang="en">Contact</span></a>
+      <button class="lang-toggle" id="lang-toggle" type="button" aria-pressed="false" aria-label="Show the whole page in English">English</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <img class="banner" src="assets/banner.jpg" width="1760" height="576"
+           alt="Okwantuni Media — Stories from around the world. Books, film and voices from every corner of the globe, carried home in Ghanaian languages.">
+      <div class="flip">
+        <h1 class="t">
+          <span lang="tw">Wiase nyinaa mu anansesɛm, wɔ Twi mu.</span>
+          <span lang="en">Stories from all around the world, in Twi.</span>
+        </h1>
+        <p class="lead t">
+          <span lang="tw">Okwantuni Media kyerɛ wiase nwoma ne anansesɛm ase kɔ Twi (Akan) mu, sɛdeɛ ɛbɛyɛ a obiara bɛtumi akenkan, ahwɛ na watie wɔ n’ankasa kasa mu.</span>
+          <span lang="en">Okwantuni Media translates the world’s books and stories into Twi (Akan), so that everyone can read, watch and listen in their own language.</span>
+        </p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="#follow"><span class="t"><span lang="tw">Di yɛn akyi</span><span lang="en">Follow us</span></span></a>
+        <a class="btn ghost" href="#mission"><span class="t"><span lang="tw">Yɛn botaeɛ</span><span lang="en">Our mission</span></span></a>
+      </div>
+      <p class="hint t">
+        <span lang="tw">Fa wo mouse si nsɛm no so, anaa mia so, na hunu Borɔfo no.</span>
+        <span lang="en">Hover over any text, or tap it, to see the English.</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- Follow -->
+  <section class="grey" id="follow">
+    <div class="wrap">
+      <div class="flip">
+        <p class="eyebrow t"><span lang="tw">Di yɛn akyi</span><span lang="en">Follow along</span></p>
+        <h2 class="t"><span lang="tw">Hwehwɛ yɛn wɔ wo fon so.</span><span lang="en">Find us on your feed.</span></h2>
+      </div>
+      <!-- Add a profile URL to data-url and the card becomes a live link. -->
+      <div class="cards four">
+        <div class="card social" data-url="https://www.youtube.com/@Okwantunipress">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="4" y="9" width="32" height="22" rx="6"/><path d="M17 15.5v9l8-4.5z"/></svg>
+          <h3>YouTube</h3>
+          <p class="t"><span lang="tw" data-go="Hwɛ ›">Ɛreba</span><span lang="en" data-go="Watch ›">Coming soon</span></p>
+        </div>
+        <div class="card social" data-url="https://www.instagram.com/okwantunipress">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><rect x="6" y="6" width="28" height="28" rx="8"/><circle cx="20" cy="20" r="6.5"/><circle cx="28" cy="12" r="0.8"/></svg>
+          <h3>Instagram</h3>
+          <p class="t"><span lang="tw" data-go="Di akyi ›">Ɛreba</span><span lang="en" data-go="Follow ›">Coming soon</span></p>
+        </div>
+        <div class="card social" data-url="https://www.tiktok.com/@okwantuni.media">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M22 6v19a6 6 0 1 1-6-6"/><path d="M22 6c0 5 3.5 8.5 8.500 8.500"/></svg>
+          <h3>TikTok</h3>
+          <p class="t"><span lang="tw" data-go="Hwɛ ›">Ɛreba</span><span lang="en" data-go="Watch ›">Coming soon</span></p>
+        </div>
+        <div class="card social" data-url="https://x.com/okwantunipress">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 7l24 26M32 7L8 33"/></svg>
+          <h3>X</h3>
+          <p class="t"><span lang="tw" data-go="Di akyi ›">Ɛreba</span><span lang="en" data-go="Follow ›">Coming soon</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mission -->
+  <section class="dark" id="mission">
+    <div class="wrap">
+      <div class="flip">
+        <p class="eyebrow t"><span lang="tw">Yɛn botaeɛ</span><span lang="en">Our mission</span></p>
+        <h2 class="t"><span lang="tw">Anansesɛm pa nni hyeɛ.</span><span lang="en">Good stories have no borders.</span></h2>
+        <p class="lead t">
+          <span lang="tw">Wiase afanan nyinaa wɔ anansesɛm ne nwoma a nyansa wɔ mu, nanso ne dodoɔ no ara nni Twi mu. Yɛn botaeɛ ne sɛ yɛbɛkyerɛ dodoɔ biara a yɛbɛtumi ase akɔ Twi mu, na yɛasesa bi nso ama afata yɛn amammerɛ.</span>
+          <span lang="en">Every corner of the world has stories and books full of wisdom, but most of them do not exist in Twi. Our goal is to translate as many as we possibly can into Twi, and to adapt them for our culture wherever we can.</span>
+        </p>
+      </div>
+      <div class="cards three">
+        <div class="card flip">
+          <h3 class="t"><span lang="tw">Wiase nyinaa</span><span lang="en">The whole world</span></h3>
+          <p class="t"><span lang="tw">Anansesɛm ne nwoma a ɛfiri aman ahodoɔ nyinaa so.</span><span lang="en">Stories and books from every nation and continent.</span></p>
+        </div>
+        <div class="card flip">
+          <h3 class="t"><span lang="tw">Wɔ Twi mu</span><span lang="en">In Twi</span></h3>
+          <p class="t"><span lang="tw">Nkyerɛaseɛ ne nsakraeɛ wɔ Twi a ɛmu da hɔ, a obiara te aseɛ.</span><span lang="en">Translations and adaptations in clear Twi that everyone understands.</span></p>
+        </div>
+        <div class="card flip">
+          <h3 class="t"><span lang="tw">Kenkan, hwɛ, tie</span><span lang="en">Read, watch, listen</span></h3>
+          <p class="t"><span lang="tw">Nwoma, video ne nne, sɛdeɛ wopɛ biara.</span><span lang="en">Books, video and audio, whichever way you prefer.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who it is for -->
+  <section class="grey" id="audience">
+    <div class="wrap">
+      <div class="flip">
+        <p class="eyebrow t"><span lang="tw">Ɛyɛ ma hwan?</span><span lang="en">Who it’s for</span></p>
+        <h2 class="t"><span lang="tw">Ma obiara a ɔka Twi.</span><span lang="en">For everyone who speaks Twi.</span></h2>
+      </div>
+      <div class="cards three">
+        <div class="card flip">
+          <h3 class="t"><span lang="tw">Wɔn a Twi yɛ wɔn kasa</span><span lang="en">Native Twi speakers</span></h3>
+          <p class="t"><span lang="tw">Ɛnyɛ obiara na Borɔfo akenkan yɛ no mmerɛ. Yɛde wiase nwoma a agye din ba Twi mu, na obiara ahunu anansesɛm no.</span><span lang="en">Not everyone is comfortable reading in English. We bring the world’s well-known books into Twi, so everyone can get to know these stories.</span></p>
+        </div>
+        <div class="card flip">
+          <h3 class="t"><span lang="tw">Wɔn a wɔpɛ sɛ wɔtie</span><span lang="en">Those who love to listen</span></h3>
+          <p class="t"><span lang="tw">Anansesɛm yɛ dɛ yie bere a wote no wɔ wo kurom kasa mu.</span><span lang="en">A story is sweeter when you hear it in your mother tongue.</span></p>
+        </div>
+        <div class="card flip">
+          <h3 class="t"><span lang="tw">Ghanafoɔ a wɔwɔ amannɔne</span><span lang="en">Ghanaians abroad</span></h3>
+          <p class="t"><span lang="tw">Nneɛma a ɛwɔ Twi ne Borɔfo mu, a ɛbɛboa wo mma ma wɔasua wɔn kasa ne wɔn amammerɛ.</span><span lang="en">Resources in both Twi and English, to help your children learn their language and their culture.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project 1 -->
+  <section class="dark" id="projects">
+    <div class="wrap">
+      <div class="flip">
+        <p class="eyebrow t"><span lang="tw">Adwuma 1 · Nwoma</span><span lang="en">Project 1 · Books</span></p>
+        <p class="big-word">Twi</p>
+        <h2 class="t"><span lang="tw">Wiase nwoma a agye din, wɔ Twi mu.</span><span lang="en">The world’s best-known books, in Twi.</span></h2>
+        <p class="sub t"><span lang="tw">Dodoɔ biara a yɛbɛtumi.</span><span lang="en">As many as we possibly can.</span></p>
+        <p class="body t">
+          <span lang="tw">Yɛrekyerɛ anansesɛm ne nwoma a ɛfiri aman ahodoɔ so ase kɔ Twi mu, baako akyi baako. Baabi a ɛbɛyɛ yie no, yɛsesa asɛm no ma ɛfata yɛn amammerɛ, na ɛnyɛ Twi kasafoɔ ahɔhosɛm.</span>
+          <span lang="en">We are translating stories and books from many nations into Twi, one after another. Where it works, we adapt the story to fit our culture, so that it never feels foreign to a Twi speaker.</span>
+        </p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="#follow"><span class="t"><span lang="tw">Di nwoma no akyi</span><span lang="en">Follow the series</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project 2 -->
+  <section class="grey">
+    <div class="wrap">
+      <div class="flip">
+        <p class="eyebrow t"><span lang="tw">Adwuma 2 · Video ne nne</span><span lang="en">Project 2 · Video &amp; audio</span></p>
+        <h2 class="t"><span lang="tw">Hwɛ na tie wɔ Twi mu.</span><span lang="en">Watch and listen in Twi.</span></h2>
+        <p class="sub t"><span lang="tw">Anansesɛm a wɔka, ɛnyɛ nea wɔkenkan nko ara.</span><span lang="en">Stories told aloud, not only read.</span></p>
+        <p class="body t">
+          <span lang="tw">Ɛnyɛ obiara na ɔkenkan Twi, nanso nnipa bebree te. Enti yɛde anansesɛm no yɛ video ne nne, na obiara atumi ahwɛ na watie.</span>
+          <span lang="en">Not everyone reads Twi, but a great many people understand it. So we turn the stories into video and audio that anyone can watch and listen to.</span>
+        </p>
+        <h3 class="sub-h t"><span lang="tw">Adɛn nti na yɛka?</span><span lang="en">Why told aloud</span></h3>
+      </div>
+      <div class="cards three">
+        <div class="card flip">
+          <h3 class="t"><span lang="tw">Kasa a wɔka</span><span lang="en">A spoken language</span></h3>
+          <p class="t"><span lang="tw">Nnipa bebree ka Twi, nanso kakraa bi na wɔkenkan. Nne ma asɛm no du obiara nkyɛn.</span><span lang="en">Many people speak Twi, but far fewer read it. Audio lets the story reach everyone.</span></p>
+        </div>
+        <div class="card flip">
+          <h3 class="t"><span lang="tw">Baabiara a wowɔ</span><span lang="en">Wherever you are</span></h3>
+          <p class="t"><span lang="tw">Wɔ wo fon so, wɔ fie, anaa wɔ kwan so.</span><span lang="en">On your phone, at home, or on the road.</span></p>
+        </div>
+        <div class="card flip">
+          <h3 class="t"><span lang="tw">Ma abusua nyinaa</span><span lang="en">For the whole family</span></h3>
+          <p class="t"><span lang="tw">Mmofra ne mpanyimfoɔ bɛtumi abom atie, wɔ Ghana anaa amannɔne.</span><span lang="en">Children and elders can listen together, in Ghana or abroad.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project 3 -->
+  <section class="mid">
+    <div class="wrap">
+      <div class="flip">
+        <span class="pill t"><span lang="tw">YƐHIA MMOA</span><span lang="en">HELP WANTED</span></span>
+        <p class="eyebrow t"><span lang="tw">Adwuma 3 · Nkyerɛaseɛ</span><span lang="en">Project 3 · Translation</span></p>
+        <h2 class="t"><span lang="tw">Boa yɛn ma yɛnkyerɛ aseɛ yie.</span><span lang="en">Help us translate well.</span></h2>
+        <p class="sub t"><span lang="tw">Yɛhia Twi kasafoɔ.</span><span lang="en">We need Twi speakers.</span></p>
+        <p class="body t">
+          <span lang="tw">Nkyerɛaseɛ pa hia nnipa a wɔte kasa no yie. Sɛ woka Twi yie a, bɛboa yɛn ma yɛnhwɛ nkyerɛaseɛ no mu, nsiesie mfomsoɔ, na ɛnyɛ nwoma a ɛfata akenkanfoɔ.</span>
+          <span lang="en">Good translation needs people who know the language deeply. If you speak Twi well, come and help us review the translations, fix the mistakes, and make editions worthy of their readers.</span>
+        </p>
+      </div>
+      <div class="cards three">
+        <div class="card step plain flip">
+          <p class="label t"><span lang="tw">Anammɔn 1</span><span lang="en">Step 1</span></p>
+          <h3 class="t"><span lang="tw">Nkyerɛaseɛ a ɛdi kan</span><span lang="en">First draft</span></h3>
+          <p class="t"><span lang="tw">Yɛkyerɛ nwoma biara ase deɛ ɛdi kan. Wotumi kenkan, nanso ɛhia nsiesie.</span><span lang="en">A first translation of each book. Readable, but it still needs polish.</span></p>
+        </div>
+        <div class="card step accent flip">
+          <p class="label t"><span lang="tw">Wo fa ni</span><span lang="en">Where you come in</span></p>
+          <h3 class="t"><span lang="tw">Hwɛ mu na siesie</span><span lang="en">Review &amp; edit</span></h3>
+          <p class="t"><span lang="tw">Twi kasafoɔ hwɛ nsɛmfua, ntwerɛeɛ ne nkyerɛaseɛ mu.</span><span lang="en">Twi speakers check the wording, spelling and meaning.</span></p>
+        </div>
+        <div class="card step plain flip">
+          <p class="label t"><span lang="tw">Botaeɛ</span><span lang="en">Goal</span></p>
+          <h3 class="t"><span lang="tw">Nwoma pa</span><span lang="en">Quality editions</span></h3>
+          <p class="t"><span lang="tw">Nwoma a ɛfata, a obiara bɛtumi akenkan na ɔne afoforɔ akyɛ.</span><span lang="en">Polished books that anyone can read and share.</span></p>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn" href="#contact"><span class="t"><span lang="tw">Bɛboa yɛn</span><span lang="en">Become a reviewer</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vision -->
+  <section class="grey" id="vision">
+    <div class="wrap">
+      <div class="flip">
+        <p class="eyebrow t"><span lang="tw">Anisoadehunu</span><span lang="en">The dream</span></p>
+        <h2 class="t"><span lang="tw">Wiase nyansa, wɔ yɛn kasa mu.</span><span lang="en">The world’s wisdom, in our language.</span></h2>
+        <p class="lead t">
+          <span lang="tw">Yɛn anisoadehunu ne sɛ da bi, Twi kasafoɔ biara bɛtumi akenkan, ahwɛ na watie wiase anansesɛm wɔ kasa a ɔte aseɛ mu. Yɛrehyɛ aseɛ seesei ara, na w’adwenkyerɛ bɛboa yɛn.</span>
+          <span lang="en">Our dream is that one day every Twi speaker can read, watch and hear the world’s stories in a language they understand. We are only just beginning, and your feedback will help us.</span>
+        </p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="#contact"><span class="t"><span lang="tw">Ka w’adwene kyerɛ yɛn</span><span lang="en">Share feedback</span></span></a>
+      </div>
+      <div class="cards two">
+        <div class="card flip">
+          <h3 class="t"><span lang="tw">Ɛnyɛ yɛn anansesɛm</span><span lang="en">Not our stories</span></h3>
+          <p class="t"><span lang="tw">Anansesɛm a yɛkyerɛ aseɛ no yɛ atwerɛfoɔ, amammerɛ ne abakɔsɛm a ɛfiri mu no dea. Yɛn adwuma ne sɛ yɛde bɛba fie wɔ Twi mu.</span><span lang="en">The stories we translate belong to the authors, cultures and histories they come from. Our work is carrying them home in Twi.</span></p>
+        </div>
+        <div class="card flip">
+          <h3 class="t"><span lang="tw">Twi ne Borɔfo</span><span lang="en">Twi and English</span></h3>
+          <p class="t"><span lang="tw">Twi na ɛdi kan, na Borɔfo di akyi, sɛdeɛ ɛbɛyɛ a mmofra a wɔwɔ amannɔne nso bɛtumi asua.</span><span lang="en">Twi comes first and English follows close behind, so that children growing up abroad can learn too.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="dark" id="contact">
+    <div class="wrap">
+      <div class="flip">
+        <p class="eyebrow t"><span lang="tw">Kasa kyerɛ yɛn</span><span lang="en">Get in touch</span></p>
+        <h2 class="t"><span lang="tw">Akwaaba.</span><span lang="en">Say hello.</span></h2>
+        <p class="lead t">
+          <span lang="tw">Wowɔ adwenkyerɛ, nwoma bi a wopɛ sɛ yɛkyerɛ aseɛ, anaa wopɛ sɛ wo ne yɛn yɛ adwuma? Yɛpɛ sɛ yɛte wo nka.</span>
+          <span lang="en">Have feedback, a book you would love to see in Twi, or want to work with us? We would love to hear from you.</span>
+        </p>
+      </div>
+      <!-- Put the contact address in data-email and the button becomes click-to-copy. -->
+      <div class="actions" id="email" data-email="">
+        <button class="btn big" id="email-btn" type="button" hidden></button>
+      </div>
+      <p class="hint t" id="email-note">
+        <span lang="tw">Yɛn email reba nnansa yi ara.</span>
+        <span lang="en">Our email address is coming soon.</span>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="mark">
+      <img src="assets/logo-white.png" alt="" width="806" height="591">
+      © 2026 Okwantuni Media · Okwantuni Press
+    </span>
+    <span class="t"><span lang="tw">Wiase anansesɛm, wɔ Twi mu.</span><span lang="en">The world’s stories, in Twi.</span></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  // Pin the whole page to English (or back to Twi).
+  var toggle = document.getElementById('lang-toggle');
+  toggle.addEventListener('click', function () {
+    var en = document.body.classList.toggle('en');
+    toggle.setAttribute('aria-pressed', en);
+    toggle.textContent = en ? 'Twi' : 'English';
+    toggle.setAttribute('aria-label', en ? 'San kɔ Twi mu' : 'Show the whole page in English');
+  });
+
+  // Touch screens have no hover: tapping a block flips it instead.
+  if (window.matchMedia('(hover: none)').matches) {
+    document.addEventListener('click', function (e) {
+      if (e.target.closest('a, button')) return;
+      var block = e.target.closest('.flip, .t');
+      if (block) block.classList.toggle('on');
+    });
+  }
+
+  // Social cards become links once a URL is filled in.
+  document.querySelectorAll('.social').forEach(function (card) {
+    var url = card.dataset.url;
+    var spans = card.querySelectorAll('.t > span');
+    if (!url) { spans.forEach(function (s) { s.classList.add('soon'); }); return; }
+    var a = document.createElement('a');
+    a.className = card.className;
+    a.href = url;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.innerHTML = card.innerHTML;
+    a.querySelectorAll('.t > span').forEach(function (s) { s.textContent = s.dataset.go; s.classList.add('go'); });
+    card.replaceWith(a);
+  });
+
+  // Contact email: click to copy.
+  var email = document.getElementById('email').dataset.email;
+  if (email) {
+    var btn = document.getElementById('email-btn');
+    var note = document.getElementById('email-note');
+    var setNote = function (tw, en) {
+      note.querySelector('[lang="tw"]').textContent = tw;
+      note.querySelector('[lang="en"]').textContent = en;
+    };
+    btn.textContent = email;
+    btn.hidden = false;
+    setNote('Mia so na fa', 'Click to copy');
+    btn.addEventListener('click', function () {
+      navigator.clipboard.writeText(email).then(function () {
+        setNote('Woafa!', 'Copied!');
+        setTimeout(function () { setNote('Mia so na fa', 'Click to copy'); }, 1800);
+      }, function () { location.href = 'mailto:' + email; });
+    });
+  }
+})();
+</script>
+</body>
+</html>
