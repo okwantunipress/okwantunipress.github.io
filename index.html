@@ -63,9 +63,13 @@
         <a class="btn" href="#follow"><span class="t"><span lang="tw">Di yɛn akyi</span><span lang="en">Follow us</span></span></a>
         <a class="btn ghost" href="#mission"><span class="t"><span lang="tw">Yɛn botaeɛ</span><span lang="en">Our mission</span></span></a>
       </div>
-      <p class="hint t">
-        <span lang="tw">Fa wo mouse si nsɛm no so, anaa mia so, na hunu Borɔfo no.</span>
-        <span lang="en">Hover over any text, or tap it, to see the English.</span>
+      <p class="hint t hint-hover">
+        <span lang="tw">Fa wo mouse si nsɛm no so na hunu Borɔfo no.</span>
+        <span lang="en">Hover over any text to see the English.</span>
+      </p>
+      <p class="hint t hint-touch">
+        <span lang="tw">Mia nsɛm no so na hunu Borɔfo no; mia so bio na san kɔ Twi mu. Wɔ button so deɛ, mia so kyɛ.</span>
+        <span lang="en">Tap any text to see the English; tap again for Twi. On buttons, press and hold.</span>
       </p>
     </div>
   </section>
@@ -317,12 +321,59 @@
     toggle.setAttribute('aria-label', en ? 'San kɔ Twi mu' : 'Show the whole page in English');
   });
 
-  // Touch screens have no hover: tapping a block flips it instead.
+  // Touch screens have no hover. Tapping text flips that block between Twi and
+  // English. Links and buttons act on a tap, so they flip on a long press.
+  // Anything flipped goes back to Twi after two minutes without interaction.
   if (window.matchMedia('(hover: none)').matches) {
+    var IDLE_MS = 2 * 60 * 1000, HOLD_MS = 500, MOVE_PX = 10;
+    var idleTimer, holdTimer, held = false, startX = 0, startY = 0;
+
+    var resetAll = function () {
+      document.querySelectorAll('.on').forEach(function (el) { el.classList.remove('on'); });
+    };
+    var touchIdle = function () {
+      clearTimeout(idleTimer);
+      idleTimer = setTimeout(resetAll, IDLE_MS);
+    };
+    ['touchstart', 'scroll', 'keydown'].forEach(function (type) {
+      window.addEventListener(type, touchIdle, { passive: true });
+    });
+
+    // Tap on text.
     document.addEventListener('click', function (e) {
+      if (held) { e.preventDefault(); e.stopPropagation(); held = false; return; }
       if (e.target.closest('a, button')) return;
       var block = e.target.closest('.flip, .t');
       if (block) block.classList.toggle('on');
+      touchIdle();
+    }, true);
+
+    // Long press on a link or button.
+    var cancelHold = function () { clearTimeout(holdTimer); };
+    document.addEventListener('touchstart', function (e) {
+      held = false;
+      cancelHold();
+      var control = e.target.closest('a, button');
+      if (!control || e.touches.length > 1) return;
+      var texts = control.matches('.t') ? [control] : control.querySelectorAll('.t');
+      if (!texts.length) return;
+      startX = e.touches[0].clientX;
+      startY = e.touches[0].clientY;
+      holdTimer = setTimeout(function () {
+        held = true;   // swallow the click that follows the release
+        texts.forEach(function (t) { t.classList.toggle('on'); });
+        if (navigator.vibrate) navigator.vibrate(10);
+      }, HOLD_MS);
+    }, { passive: true });
+    document.addEventListener('touchmove', function (e) {
+      var t = e.touches[0];
+      if (Math.abs(t.clientX - startX) > MOVE_PX || Math.abs(t.clientY - startY) > MOVE_PX) cancelHold();
+    }, { passive: true });
+    document.addEventListener('touchend', cancelHold);
+    document.addEventListener('touchcancel', cancelHold);
+    // Keep the browser's own long-press menu off links and buttons.
+    document.addEventListener('contextmenu', function (e) {
+      if (e.target.closest('a, button')) e.preventDefault();
     });
   }
 

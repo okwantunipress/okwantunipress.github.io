@@ -41,13 +41,22 @@ a.t, button.t, .btn .t, span.t { display: inline-grid; }
 }
 .t > span[lang="en"] { opacity: 0; visibility: hidden; }
 
-:is(.t:hover, .flip:hover .t, .flip:focus-within .t, .flip.on .t, .t.on, body.en .t) > span[lang="en"] {
-  opacity: 1;
-  visibility: visible;
+:is(.flip.on .t, .t.on, body.en .t) > span[lang="en"] { opacity: 1; visibility: visible; }
+:is(.flip.on .t, .t.on, body.en .t) > span[lang="tw"] { opacity: 0; visibility: hidden; }
+
+/* Mouse and trackpad: hover reveals English. Kept off touch screens, where
+   hover sticks after a tap and would fight the tap toggle. */
+@media (hover: hover) {
+  :is(.t:hover, .flip:hover .t, .flip:focus-within .t) > span[lang="en"] { opacity: 1; visibility: visible; }
+  :is(.t:hover, .flip:hover .t, .flip:focus-within .t) > span[lang="tw"] { opacity: 0; visibility: hidden; }
+  .hint-touch { display: none; }
 }
-:is(.t:hover, .flip:hover .t, .flip:focus-within .t, .flip.on .t, .t.on, body.en .t) > span[lang="tw"] {
-  opacity: 0;
-  visibility: hidden;
+
+/* Touch: tap text to flip it; press and hold links and buttons. */
+@media (hover: none) {
+  .hint-hover { display: none; }
+  .flip, .t { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  a, button { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
 }
 
 /* ---------- Nav ---------- */
